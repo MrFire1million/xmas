@@ -1,7 +1,6 @@
-// Add Alec's verified public payment links here before enabling contributions.
-// Examples of the expected link shapes: https://venmo.com/u/USERNAME and https://cash.app/$CASHTAG
+// Public gift contribution destinations.
 window.WISHLIST_CONFIG = {
   recipientName: 'Alec',
-  venmoUrl: '',
-  cashAppUrl: '',
+  venmoUrl: 'https://venmo.com/u/alecmustafayev',
+  cashAppUrl: 'https://cash.app/$AlecMustafayev',
 };
