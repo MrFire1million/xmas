@@ -5,7 +5,7 @@ const giftPrice=p=>giftTotal(p)===null?'Total awaiting confirmation':money(giftT
 const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const outfitAliases={"outfit-27":"B0D1XHWTNM","B0FSGHR275": "outfit-30", "B014E1QBXA": "outfit-31", "B0GZ5L13QR": "outfit-32"};
-const categoryOrder=["Gear & Everyday Items", "Bags & Pouches", "Outfits", "Towels", "Wearable Accessories", "Belts", "Socks", "Hats", "Footwear", "Outerwear & Sets", "Dresses & Tunics", "Pajamas", "Pants", "Tops & Knitwear"];
+const categoryOrder=["Belts", "Gear & Everyday Items", "Footwear", "Socks", "Bags & Pouches", "Outfits", "Towels", "Wearable Accessories", "Hats", "Outerwear & Sets", "Dresses & Tunics", "Pajamas", "Pants", "Tops & Knitwear"];
 let favorites=new Set();try{favorites=new Set(JSON.parse(localStorage.getItem('wishlist-favorites')||'[]').map(id=>outfitAliases[id]||id));}catch{}
 let products=[],category='All',current=null,slide=0,slideshow=null,fundingItem=null;
 const config=window.WISHLIST_CONFIG||{};
